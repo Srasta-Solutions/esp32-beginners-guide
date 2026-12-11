@@ -1,0 +1,15 @@
+# Arduino build outputs
+build/
+*.bin
+*.elf
+*.map
+
+# Local secrets (never commit Wi-Fi credentials)
+secrets.h
+**/secrets.h
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
